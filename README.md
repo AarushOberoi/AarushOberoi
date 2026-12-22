@@ -10,7 +10,6 @@ I, Aarush Oberoi, am a 14-year-old high school freshman in New Delhi, India with
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=AarushOberoi&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AarushOberoi&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"/><br/>
-<img src="https://streak-stats.demolab.com/?user=AarushOberoi&theme=github_dark&hide_border=false"/><br/>
 ![](https://streak-stats.demolab.com/?user=AarushOberoi&theme=github_dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AarushOberoi&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
