@@ -13,6 +13,12 @@ I, Aarush Oberoi, am a 14-year-old high school freshman in New Delhi, India with
 ![](https://streak-stats.demolab.com/?user=AarushOberoi&theme=github_dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AarushOberoi&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aarushoberoi&show_icons=true&locale=en&layout=compact" alt="aarushoberoi" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aarushoberoi&show_icons=true&locale=en" alt="aarushoberoi" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aarushoberoi&" alt="aarushoberoi" /></p>
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
